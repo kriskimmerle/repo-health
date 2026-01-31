@@ -2,6 +2,20 @@
 
 **A medical checkup for your repo.** One command, an A–F grade, actionable recommendations.
 
+## Installation
+
+```bash
+# Clone the repo
+git clone https://github.com/kriskimmerle/repo-health.git
+cd repo-health
+
+# Or just grab the single file
+curl -O https://raw.githubusercontent.com/kriskimmerle/repo-health/main/repo_health.py
+chmod +x repo_health.py
+```
+
+No dependencies to install — pure Python stdlib.
+
 ## Usage
 
 ```bash
